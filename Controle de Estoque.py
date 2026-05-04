@@ -1,0 +1,7 @@
+produto = ('body','cropped','calça','sapato')
+disponibilidade = ('disponíveis:900','disponíveis:400','disponíveis:100','disponíveis:300')
+preço = ('valor:100.00', 'valor:80.00', 'valor:200.00', 'valor:560.00')
+print( produto [0], disponibilidade [0],preço [0])
+print( produto [1], disponibilidade [1],preço [1])
+print(produto [2],disponibilidade [2],preço [2])
+print(produto [3],disponibilidade [3],preço [3])
