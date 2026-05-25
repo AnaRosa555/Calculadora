@@ -1,5 +1,9 @@
 def saudacao(nome):
-<<<<<<< HEAD
-  return f'Boa tarde , Bom dia {nome}'
+  return f'Tenha um otimo final de semana, {nome} '
 
-print(saudacao('Mundo'))
+def soma(n1 , n2):
+  resultado = n1 + n2
+  return(resultado)
+
+
+print(saudacao('Valentina'))
